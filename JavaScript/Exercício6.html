@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Solicita o valor total (original) do produto
+let valorOriginal = prompt("Digite o valor total do produto (R$):");
+valorOriginal = parseFloat(valorOriginal);
+
+// 2) Solicita o valor do produto com o desconto já aplicado
+let valorComDesconto = prompt("Digite o valor do produto com desconto (R$):");
+valorComDesconto = parseFloat(valorComDesconto);
+
+// 3) Calcule o valor da porcentagem de desconto
+let valorDescontoReais = valorOriginal - valorComDesconto;
+let porcentagemDesconto = (valorDescontoReais / valorOriginal) * 100;
+
+// 4) Retorne o valor final para o cliente
+alert("O desconto aplicado foi de: " + porcentagemDesconto.toFixed(2) + "%");
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Solicita dois valores numéricos ao usuário
+let primeiroNumero = parseFloat(prompt("Digite o primeiro número (dividendo):"));
+let segundoNumero = parseFloat(prompt("Digite o segundo número (divisor):"));
+
+// Validação: verifica se são números válidos
+if (isNaN(primeiroNumero) || isNaN(segundoNumero)) {
+    alert("Por favor, insira apenas valores numéricos válidos.");
+} 
+// Validação: impede a divisão por zero
+else if (segundoNumero === 0) {
+    alert("Erro: Não é possível dividir um número por zero!");
+} 
+else {
+    // 2) Divide os dois valores
+    let resultado = primeiroNumero / segundoNumero;
+
+    // 3) Retorna o valor final para o usuário
+    alert("O resultado da divisão é: " + resultado);
+}
+    </script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Solicita a idade do nadador
+let idade = prompt("Digite a idade do nadador:");
+idade = parseInt(idade);
+
+// 2) Verifica a idade e classifica na categoria correspondente
+if (idade >= 5 && idade <= 7) {
+    alert("Categoria: Infantil A");
+} 
+else if (idade >= 8 && idade <= 10) {
+    alert("Categoria: Infantil B");
+} 
+else if (idade >= 11 && idade <= 13) {
+    alert("Categoria: Juvenil A");
+} 
+else if (idade >= 14 && idade <= 17) {
+    alert("Categoria: Juvenil B");
+} 
+else if (idade >= 18) {
+    alert("Categoria: Adulto");
+} 
+else {
+    // Caso a idade seja menor que 5 ou o usuário digite um valor inválido
+    alert("Idade inválida ou muito jovem para competir (mínimo 5 anos).");
+}
+    </script>
+</body>
+</html>

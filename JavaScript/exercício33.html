@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Recebe o número do mês do usuário
+let numeroMes = prompt("Digite um número de 1 a 12 para saber o mês e seus dias:");
+numeroMes = parseInt(numeroMes);
+
+// 2) Verifica o número e retorna o mês e a quantidade de dias
+switch (numeroMes) {
+    // Meses com 31 dias
+    case 1:
+        alert("Mês: Janeiro | Dias: 31");
+        break;
+    case 3:
+        alert("Mês: Março | Dias: 31");
+        break;
+    case 5:
+        alert("Mês: Maio | Dias: 31");
+        break;
+    case 7:
+        alert("Mês: Julho | Dias: 31");
+        break;
+    case 8:
+        alert("Mês: Agosto | Dias: 31");
+        break;
+    case 10:
+        alert("Mês: Outubro | Dias: 31");
+        break;
+    case 12:
+        alert("Mês: Dezembro | Dias: 31");
+        break;
+
+    // Meses com 30 dias
+    case 4:
+        alert("Mês: Abril | Dias: 30");
+        break;
+    case 6:
+        alert("Mês: Junho | Dias: 30");
+        break;
+    case 9:
+        alert("Mês: Setembro | Dias: 30");
+        break;
+    case 11:
+        alert("Mês: Novembro | Dias: 30");
+        break;
+
+    // Fevereiro (caso especial)
+    case 2:
+        alert("Mês: Fevereiro | Dias: 28 (ou 29 em anos bissextos)");
+        break;
+
+    // Caso o usuário digite um número inválido
+    default:
+        alert("Número inválido! Por favor, digite apenas números de 1 a 12.");
+        break;
+}
+    </script>
+</body>
+</html>

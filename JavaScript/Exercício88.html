@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Solicita o resultado do jogo ao usuário
+let resultado = prompt("Qual foi o resultado do jogo? (Digite: venceu, empatou ou perdeu)");
+
+// Transforma o texto recebido em letras minúsculas para evitar erros de digitação
+resultado = resultado.toLowerCase().trim();
+
+// Variável para armazenar a pontuação
+let pontos = 0;
+
+// 2) Verifica o resultado e calcula a quantidade de pontos
+switch (resultado) {
+    case "venceu":
+        pontos = 3;
+        alert("Vitória! Seu time somou " + pontos + " pontos.");
+        break;
+        
+    case "empatou":
+        pontos = 1;
+        alert("Empate! Seu time somou " + pontos + " ponto.");
+        break;
+        
+    case "perdeu":
+        pontos = 0;
+        alert("Derrota. Seu time não somou pontos (0 pontos).");
+        break;
+        
+    default:
+        // Caso o usuário digite algo diferente das opções válidas
+        alert("Resultado inválido! Por favor, digite apenas: venceu, empatou ou perdeu.");
+        break;
+}
+    </script>
+</body>
+</html>

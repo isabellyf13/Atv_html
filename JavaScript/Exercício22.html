@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Recebe o número do usuário
+let numero = prompt("Digite um número de 1 a 7 para saber o dia da semana:");
+numero = parseInt(numero);
+
+// 2) Verifica o número e define o dia correspondente
+switch (numero) {
+    case 1:
+        alert("O dia correspondente é: Domingo");
+        break;
+    case 2:
+        alert("O dia correspondente é: Segunda-feira");
+        break;
+    case 3:
+        alert("O dia correspondente é: Terça-feira");
+        break;
+    case 4:
+        alert("O dia correspondente é: Quarta-feira");
+        break;
+    case 5:
+        alert("O dia correspondente é: Quinta-feira");
+        break;
+    case 6:
+        alert("O dia correspondente é: Sexta-feira");
+        break;
+    case 7:
+        alert("O dia correspondente é: Sábado");
+        break;
+    default:
+        // Caso o usuário digite um número fora do intervalo (ex: 0, 8, 99) ou um texto
+        alert("Número inválido! Por favor, digite apenas números de 1 a 7.");
+        break;
+}
+    </script>
+</body>
+</html>

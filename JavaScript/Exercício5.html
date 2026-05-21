@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Solicita a distância (em quilômetros) percorrida
+let distancia = prompt("Digite a distância percorrida (em km):");
+distancia = parseFloat(distancia);
+
+// 2) Solicita a quantidade de combustível (em litros) gastos
+let litros = prompt("Digite a quantidade de combustível gasta (em litros):");
+litros = parseFloat(litros);
+
+// 3) Calcule a média (quilômetros por litro)
+let mediaConsumo = distancia / litros;
+
+// 4) Retorna o valor final para o usuário
+// O método .toFixed(2) serve para limitar o resultado a duas casas decimais
+alert("A média de consumo da sua moto é de: " + mediaConsumo.toFixed(2) + " km/L.");
+    </script>
+</body>
+</html>

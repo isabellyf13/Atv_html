@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Recebe o número do usuário
+let numero = prompt("Digite um número:");
+numero = parseFloat(numero);
+
+// Variáveis para guardar as respostas textuais
+let classificacaoSinal = "";
+let classificacaoParidade = "";
+
+// 2) Verifica se é positivo, negativo ou zero
+if (numero > 0) {
+    classificacaoSinal = "POSITIVO";
+} else if (numero < 0) {
+    classificacaoSinal = "NEGATIVO";
+} else {
+    classificacaoSinal = "NEUTRO (ZERO)";
+}
+
+// 3) Verifica se é par ou ímpar
+// Usamos Math.abs() para o caso de números negativos (ex: -4 % 2 continua sendo par)
+if (Math.abs(numero) % 2 === 0) {
+    classificacaoParidade = "PAR";
+} else if (Math.abs(numero) % 2 === 1) {
+    classificacaoParidade = "ÍMPAR";
+} else {
+    classificacaoParidade = "um número com casas decimais (não se aplica)";
+}
+
+// 4) Retorna o valor final para o usuário
+alert("O número " + numero + " é:\n" + 
+      "- " + classificacaoSinal + "\n" + 
+      "- " + classificacaoParidade);
+    </script>
+</body>
+</html>

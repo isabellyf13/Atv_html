@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Solicita o resultado do exercício 3 (total de dias)
+let totalDias = prompt("Digite o total de dias vividos (resultado do Exercício 3):");
+totalDias = parseInt(totalDias);
+
+// 2) Transforma o resultado em anos, meses e dias
+
+// Calcula o total de anos inteiros
+let anos = Math.floor(totalDias / 365); 
+// Descobre quantos dias sobraram após tirar os anos
+let restoDias = totalDias % 365;        
+
+// Dos dias que sobraram, calcula o total de meses inteiros
+let meses = Math.floor(restoDias / 30);  
+// O que sobrar agora são os dias finais
+let dias = restoDias % 30;              
+
+// 3) Retorna o valor final para o usuário
+alert("Isso equivale a aproximadamente:\n" + 
+      anos + " ano(s), " + 
+      meses + " mês(es) e " + 
+      dias + " dia(s).");
+    </script>
+</body>
+</html>

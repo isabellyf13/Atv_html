@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+// 1) Recebe a letra do usuário
+let letra = prompt("Digite uma letra:");
+
+// Garante que a letra seja testada em minúsculo
+letra = letra.toLowerCase();
+
+// 2) Verifica usando a estrutura switch
+switch (letra) {
+    case 'a':
+    case 'e':
+    case 'i':
+    case 'o':
+    case 'u':
+        alert("A letra '" + letra + "' é uma VOGAL.");
+        break; // O break impede que o código continue executando os casos abaixo
+        
+    default:
+        alert("A letra '" + letra + "' é uma CONSOANTE (ou um caractere especial).");
+        break;
+}
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Solicita um valor numérico ao usuário
+let valorOriginal = parseFloat(prompt("Digite o valor em reais (R$):"));
+
+// Verifica se o usuário digitou um número válido
+if (isNaN(valorOriginal) || valorOriginal <= 0) {
+    alert("Por favor, insira um valor numérico válido.");
+} else {
+    // 2) Acrescenta 15% de desconto no valor aplicado
+    let desconto = valorOriginal * 0.15;
+    let valorFinal = valorOriginal - desconto;
+
+    // 3) Retorna o valor final em reais para o usuário
+    // O método toFixed(2) serve para forçar duas casas decimais (como no dinheiro)
+    alert("Valor com 15% de desconto: R$ " + valorFinal.toFixed(2));
+}
+    </script>
+</body>
+</html>

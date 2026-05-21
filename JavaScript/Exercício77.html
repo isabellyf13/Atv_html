@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Lê os dois valores (a e b) do usuário
+let a = prompt("Digite o valor de A:");
+let b = prompt("Digite o valor de B:");
+
+// Converte os valores para números inteiros
+a = parseInt(a);
+b = parseInt(b);
+
+// 2) Verifica se são múltiplos
+// Regra 1: Um número não pode ser dividido por zero
+if (a === 0 || b === 0) {
+    alert("Zero não pode ser divisor. Insira valores maiores que zero para testar a multiplicidade.");
+} 
+// Regra 2: Verifica se o resto da divisão de A por B é zero, OU de B por A é zero
+else if (a % b === 0 || b % a === 0) {
+    alert("Os números " + a + " e " + b + " SÃO múltiplos.");
+} 
+// Regra 3: Se sobra resto em ambas as divisões, eles não são múltiplos
+else {
+    alert("Os números " + a + " e " + b + " NÃO SÃO múltiplos.");
+}
+    </script>
+</body>
+</html>

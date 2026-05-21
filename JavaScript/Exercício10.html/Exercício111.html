@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1) Solicita o valor do ângulo ao usuário
+let angulo = prompt("Digite a medida do ângulo (em graus):");
+angulo = parseFloat(angulo);
+
+// 2) Verifica e classifica o ângulo de acordo com a sua medida
+if (angulo === 0 || angulo === 180) {
+    alert("Classificação: Ângulo Raso (ou nulo, caso seja 0°)");
+} 
+else if (angulo > 0 && angulo < 90) {
+    alert("Classificação: Ângulo Agudo");
+} 
+else if (angulo === 90) {
+    alert("Classificação: Ângulo Reto");
+} 
+else if (angulo > 90 && angulo < 180) {
+    alert("Classificação: Ângulo Obtuso");
+} 
+else if (angulo > 180 && angulo < 360) {
+    alert("Classificação: Ângulo Côncavo");
+} 
+else if (angulo === 360) {
+    alert("Classificação: Ângulo Completo (ou de uma volta)");
+} 
+else {
+    // Caso o ângulo seja negativo ou maior que 360°
+    alert("Valor fora do intervalo padrão de classificação (0° a 360°).");
+}
+    </script>
+</body>
+</html>
